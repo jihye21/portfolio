@@ -697,7 +697,7 @@
                     <div class="project-desc-block">
                         <p><strong>[상황]</strong> 100명의 유저가 하나의 동일한 티켓에 동시 요청을 보낼 때, 데이터 정합성이 깨져 재고가 음수가 되거나 복수 예매 위험 발생.</p>
                         <p><strong>[과제]</strong> 초과 예매로 인한 데이터 부정 정합성을 방지하고 최종 재고 0개 유지 및 단 한 명 성공의 무결성 증명 필요.</p>
-                        <p><strong>[해결]</strong> JUnit5 환경에서 ExecuterService로 100개의 멀티스레드 풀을 생성하고 CountDownLatch를 활용하여 100명의 가상 유저가 동일한 시점에 요청을 하도록 동시성 메커니즘을 설계<br>
+                        <p><strong>[해결]</strong> JUnit5 환경에서 ExecutorService로 100개의 멀티스레드 풀을 생성하고 CountDownLatch를 활용하여 100명의 가상 유저가 동일한 시점에 요청을 하도록 동시성 메커니즘을 설계<br>
                                                    동시성 제어를 위해 Redisson 분산 락을 도입하여 진입 단계에서 순차적 격리를 수행.</p>
                         <p><strong>[결과]</strong> 분산 락을 통해 멀티스레드 환경에서도 데이터 경합을 제어, 최종 티켓이 0이 되며 데이터 무결성 보장.</p>
                     </div>
