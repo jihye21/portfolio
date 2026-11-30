@@ -513,6 +513,7 @@
 
             <p><strong>[100명 동시성 검증]</strong> JUnit5 <code>ExecutorService</code> + <code>CountDownLatch</code> 환경에서 <strong>Redisson 분산 락</strong>을 적용해 남은 좌석 1개에 100명 동시 요청 시 단 1명 성공 및 재고 0개 무결성 입증.</p>
             <p><strong>[1,000 VU 대기열 제어]</strong> <strong>Redis Sorted Set</strong> 대기열 및 Scheduler(초당 100명 진입) 설계로 15,341건 중 14,861건 성공(<strong>308.55 RPS</strong>, <strong>p(95) 1.91s</strong>) 달성.</p>
+			<p><strong>[Lua Script 원자화 최적화]</strong> <strong>Redis Sorted Set</strong> 다중 Redis 명령(SISMEMBER, ZRANK, INCR, ZADD)을 단일 EVALSHA 스크립트로 통합하여 네트워크 RTT를 최소화, 스파이크 부하(1,000건) 기준 253.66 RPS, p(95) 102.02ms, 성공률 100%(에러율 0%) 달성.</p>
             <div class="link-row">
                 <a href="https://drive.google.com/file/d/13o51nQs2QtkOOjVXydC4A3JyJk67ce9G/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-black">
                     <i class="fa-solid fa-terminal" aria-hidden="true"></i> 동시성 로그
