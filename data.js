@@ -159,7 +159,7 @@ const companies = {
     "b7m4-tx-lock": {
         badge: "BACKEND ENGINEER",
         title: "대규모 트래픽과 동시성 제어를<br>끝까지 파고드는 개발자",
-        desc: "수천만 사용자 트래픽 환경에서도 데이터 정합성을 지킬 수 있도록, 분산 락과 Lua Script 최적화로 병목을 해결해 온 백엔드 엔지니어입니다.",
+        desc: "복잡한 사용자 트래픽 환경에서도 데이터 정합성을 지킬 수 있도록, 분산 락과 Lua Script 최적화로 병목을 해결해 온 백엔드 엔지니어입니다.",
         tags: ["Spring Boot", "Redis / Lua", "Concurrency", "Traffic Optimization"],
         techStack: {
             categories: [
