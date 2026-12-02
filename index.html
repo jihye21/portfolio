@@ -110,14 +110,15 @@
                     <span class="block-label">EXPERIENCE</span>
                     <span class="drag-handle"><i class="fa-solid fa-grip-vertical" aria-hidden="true"></i> DRAG</span>
                 </div>
-                <h2>실무 인프라 &amp; 보안 엔지니어링</h2>
+                <h2>상용 SW 보안 통신 &amp; 인프라 엔지니어링</h2>
                 <ul>
-                    <li><strong>CI/CD &amp; 무중단 개선:</strong> GitHub Actions 배포 자동화 및 SSL 갱신 시 Nginx 포트 충돌을 Hook 재설계</li>
-                    <li><strong>관제 및 보안:</strong> BetterStack 외부 모니터링 및 fail2ban 커스텀 필터로 무차별 대입 공격 차단</li>
-                    <li><strong>의료기기 보안 통신:</strong> 기기 식별·상호인증 및 AES-CCM 암호화 파이프라인 구축</li>
+                    <li><strong>비동기 패킷 처리 리팩토링:</strong> 멀티스레드와 Mutex Lock 기반 Thread-Safe Queue를 도입해 BLE 패킷 병목 해소 및 데이터 유실 방지</li>
+                    <li><strong>PKI 기반 기기 상호인증 핸드셰이크:</strong> 기기·SW의 CSR 및 JSON 기반 인증서를 생성·등록하고, 초기 보안 패킷 검증을 통한 무결성·상호인증 파이프라인 구축</li>
+                    <li><strong>AES-CCM 암호화 및 토큰 인증:</strong> 사용자 인증 토큰 발급 및 민감 자격증명을 AES-CCM 알고리즘으로 암호화하여 로컬 보안 영역에 저장하는 인증 모듈 구현</li>
+                    <li><strong>무중단 배포 및 서버 보안 관제:</strong> GitHub Actions CI/CD 자동화, SSL 갱신 시 Nginx 포트 충돌 Hook 재설계, BetterStack 및 fail2ban 커스텀 필터로 무차별 대입 공격 차단</li>
                 </ul>
             </article>
-            
+
             <!-- Block 4: 동적 프로젝트 카드 컨테이너 -->
             <section class="span-12" id="projects" aria-label="선별 프로젝트 목록">
                 <div id="project-list" class="dynamic-project-grid">
