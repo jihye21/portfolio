@@ -85,19 +85,21 @@ const allProjects = {
     },
     "ax-pwc-hackathon": {
         badge: "HACKATHON · AI WORKFLOW",
-        title: "캠페인 수요 변동 대응 자원 배분 및 PO 의사결정 지원 플랫폼",
-        summary: "AX 인재전쟁 x PwC 해커톤 프로젝트. 시뮬레이션 데이터 기반 부서별 LLM 맞춤형 권고안 생성, 금액 구간별 다중 승인",
+        title: "AX_flow : 다중 도메인 현금 흐름 시뮬레이션 및 의사결정 지원 플랫폼",
+        summary: "AX 인재전쟁 x PwC 해커톤 프로젝트. 재무·마케팅·공급망 통합 현금 흐름 시뮬레이션 및 규칙 기반 승인·LLM 권고·경영진 리포트 자동화",
         kpis: [
-            { value: "HITL", label: "금액 구간별 다중 승인 제어" },
-            { value: "100% 추적", label: "프롬프트·응답·승인 감사 로그" }
+            { value: "3대 도메인", label: "재무·마케팅·공급망 통합 정합성" },
+            { value: "HITL", label: "리스크·금액 구간별 다중 승인" },
+            { value: "100% 무결성", label: "해시 매니페스트·감사 로그 검증" }
         ],
         details: [
-            "<strong>시뮬레이션-LLM 권고 파이프라인:</strong> Shortfall 및 PO 산출 수치를 구조화하여 전달하고, 구매·영업·마케팅 부서별 맞춤형 조치와 장단점을 JSON 형태로 자동 생성.",
-            "<strong>Human-in-the-Loop 승인 제어:</strong> AI 오작동 리스크 방지를 위해 금액 구간 규칙(<code>approval_requirements</code>)에 따라 승인자를 지정",
-            "<strong>재무 무결성 및 감사 추적:</strong> <code>idempotency_key</code>로 중복을 방지하고, 프롬프트·LLM 응답·승인 이력을 <code>audit_logs</code>에 기록하여 기업 환경의 신뢰성 확보."
+            "<strong>다중 도메인 현금 흐름 시뮬레이션:</strong> 재무·마케팅·공급망 CSV 정합성을 사전 검증(<code>validate_files.py</code>)하고, 3가지 수요 시나리오별 현금 잔액 변동과 부서별 LLM 맞춤형 권고안을 JSON으로 도출.",
+            "<strong>Human-in-the-Loop 승인 제어:</strong> AI 오작동 및 재무 리스크 방지를 위해 비즈니스 임계치(<code>approval_rules.py</code>)에 따라 승인 플래그를 자동 생성하고 다중 승인자를 지정.",
+            "<strong>재무 무결성 및 경영진 자동 리포팅:</strong> <code>idempotency_key</code> 중복 차단 및 UUID 격리 실행으로 감사 이력과 해시 매니페스트(<code>manifest.json</code>)를 검증하며, 경영진 요약 보고서(<code>one_pager.pdf</code>)를 자동 생성."
         ],
         tags: ["LLM", "Human-in-the-Loop", "Audit Log"],
         links: [
+            { label: "Live Demo", url: "https://ax-flow.onrender.com/", primary: true, icon: "fa-solid fa-arrow-up-right-from-square" },
             { label: "GitHub Repository", url: "https://github.com/jihye21/AX_flow", primary: true, icon: "fa-brands fa-github" }
         ]
     },
@@ -175,7 +177,7 @@ const companies = {
     "x9k2-ax-core": {
         badge: "AI NATIVE",
         title: "AI의 추론과 수리적 무결성을 결합해<br>안전한 AX를 설계하는 엔지니어",
-        desc: "AI 환각 리스크를 통제하기 위해, LLM의 의도 파싱과 수리 최적화·가드레일·트랜잭션 멱등성을 분리 설계하고 대규모 트래픽 병목까지 검증해 온 AI 엔지니어입니다.",
+        desc: "AI 환각 리스크를 통제하기 위해, LLM의 의도 파싱과 수리 최적화·가드레일·트랜잭션 멱등성을 분리 설계하고 대규모 트래픽 병목까지 검증해 온 AX 엔지니어입니다.",
         tags: ["LLM Guardrails", "Mathematical Optimization", "Human-in-the-Loop", "Concurrency / k6"],
         techStack: {
             categories: [
@@ -185,7 +187,7 @@ const companies = {
             ],
             pills: ["LLM Guardrails", "Python", "Spring Boot", "Redis", "Next.js", "k6"]
         },
-        projectIds: ["promo-lens", "ax-pwc-hackathon", "ticket-ing", "dental-stock"]
+        projectIds: ["ax-pwc-hackathon", "promo-lens", "dental-stock", "ticket-ing"]
     },
 
     // toy project
